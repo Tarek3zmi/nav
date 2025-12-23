@@ -1,0 +1,41 @@
+:root {
+  --green: #20b486;
+}
+
+/* Links */
+.navbar .nav-link {
+  color: #0f172a;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+  color: var(--green);
+}
+
+/* Buttons */
+.btn-success {
+  background-color: var(--green);
+  border-color: var(--green);
+ 
+}
+
+.btn-outline-success {
+  color: var(--green);
+  border-color: var(--green);
+}
+
+.btn-outline-success:hover {
+  background-color: var(--green);
+  color: #fff;
+}
+
+/* Navbar Toggler */
+.navbar-toggler {
+  border: none;
+}
+
+.navbar-toggler:focus {
+  box-shadow: none;
+}
